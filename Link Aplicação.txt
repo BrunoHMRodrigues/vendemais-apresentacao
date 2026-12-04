@@ -1,0 +1,5 @@
+Aplicação Vendemais:
+https://vendamais.onrender.com/
+
+Aplicação Homologação:
+https://vendemais-homologacao.vercel.app/
